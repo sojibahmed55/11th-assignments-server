@@ -27,7 +27,8 @@ async function run() {
   try {
     // Connect the client to the server	(optional starting in v4.7) 
 
-    // ki bollen bujlam na
+
+    
     await client.connect();
 
     const assignmentsCollection = client
