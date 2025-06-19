@@ -155,56 +155,6 @@ async function run() {
       res.send(result);
     });
 
-    // const assignmentsCollection = client
-    //   .db("assignmentDB")
-    //   .collection("assignments");
-    // const MyAttemptsCollection = client
-    //   .db("assignmentDB")
-    //   .collection("MyAttempts");
-
-    // app.get("/assignments", async (req, res) => {
-    //   const result = await assignmentsCollection.find().toArray();
-    //   res.send(result);
-    // });
-
-    // //
-    // app.get("/myattemps", async (req, res) => {
-    //   res.send(await MyAttemptsCollection.find().toArray());
-    // });
-
-    // app.post("/myattemps", async (req, res) => {
-    //   res.send(await MyAttemptsCollection.insertOne(req.body));
-    // });
-
-    // app.post("/assignments", async (req, res) => {
-    //   newAssignment = req.body;
-    //   console.log(newAssignment);
-    //   const result = await assignmentsCollection.insertOne(newAssignment);
-    //   res.send(result);
-    // });
-
-    // app.get("/assignments/:id", async (req, res) => {
-    //   const id = req.params.id;
-    //   const query = { _id: new ObjectId(id) };
-    //   const result = await assignmentsCollection.findOne(query);
-    //   res.send(result);
-    // });
-
-    // app.put("/assignments/:id", async (req, res) => {
-    //   const id = req.params.id;
-    //   const filter = { _id: new ObjectId(id) };
-    //   const options = { upsert: true };
-    //   const updateAssignment = req.body;
-    //   const updateDoc = {
-    //     $set: updateAssignment,
-    //   };
-    //   const result = await assignmentsCollection.updateOne(
-    //     filter,
-    //     updateDoc,
-    //     options
-    //   );
-    //   res.send(result);
-    // });
 
     // // ORG
     // // app.delete("/assignments/:id", async(req, res) => {
