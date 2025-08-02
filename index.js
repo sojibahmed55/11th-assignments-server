@@ -63,15 +63,18 @@ async function run() {
       res.send(result);
     });
 
+
     app.get("/my-assignment", verifyToken, async (req, res) => {
       res.send(
         await takeAssignment.find({ examineEmail: req.query.email }).toArray()
       );
     });
 
+
     app.post("/take-assignment", verifyToken, async (req, res) => {
       res.send(await takeAssignment.insertOne(req.body));
     });
+
 
     app.patch("/mark/:id", verifyToken, async (req, res) => {
       try {
@@ -106,6 +109,7 @@ async function run() {
         _id: new ObjectId(id),
       });
 
+      
       if (assignment.createdByEmail !== requesterEmail) {
         return res.status(403).send({
           error: "Forbidden: You can only delete your own assignments.",
